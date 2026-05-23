@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+p {
+  font-family: 'Kh Baphnom Moul5', sans-serif;
+}
+@them{
+    --colo-love:rgb(153, 195, 255);
+}
